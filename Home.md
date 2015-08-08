@@ -2,8 +2,9 @@
 
 Welcome to the angular wiki!
 
-- [[performance]]
-- [[Glossary]]
+1. [[performance]]
+1.1 [[Glossary]]
+
 - [[Developer Guide|Guide]]
 
 Фрейворк написан на ангийском языке. Выбор определен тем, что при реализации крупних приложений на других языках(Н-р: Java, реализация кода на англ)
